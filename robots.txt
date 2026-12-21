@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://tongji.studio/sitemap-index.xml
